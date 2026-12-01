@@ -9,7 +9,24 @@ export interface ResearchNewsItem {
   title: string;
   journal: string;
   image: string;
+  /** 邀请函配三张现场照片，使用网页相纸拼贴保留原图。 */
+  photos?: string[];
   description: string;
+}
+
+function ConferenceCollage({ item }: { item: ResearchNewsItem }) {
+  return (
+    <div className="conference-collage" role="img" aria-label={item.title}>
+      <div className="conference-paper conference-invitation">
+        <Image src={item.image} alt="" fill sizes="40vw" className="object-contain" />
+      </div>
+      {item.photos?.map((photo, index) => (
+        <div key={photo} className={`conference-paper conference-photo-${index + 1}`}>
+          <Image src={photo} alt="" fill sizes="40vw" className="object-contain" />
+        </div>
+      ))}
+    </div>
+  );
 }
 
 interface ResearchNewsProps {
@@ -90,13 +107,13 @@ export default function ResearchNews({ items, title, shape = 'landscape' }: Rese
                   : 'aspect-[4/3] bg-neutral-200 dark:bg-neutral-700'
               }`}
             >
-              <Image
+              {item.photos?.length === 3 ? <ConferenceCollage item={item} /> : <Image
                 src={item.image}
                 alt={item.title}
                 fill
                 className={`${isPortrait ? 'object-contain' : 'object-cover'} group-hover:scale-105 transition-transform duration-500`}
                 sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-              />
+              />}
             </button>
 
             {/* Card Content */}
@@ -173,15 +190,19 @@ export default function ResearchNews({ items, title, shape = 'landscape' }: Rese
               onClick={(event) => event.stopPropagation()}
               className="flex flex-col items-center max-h-full"
             >
-              <div className="relative w-[88vw] h-[70vh] max-w-5xl">
-                <Image
+              <div className="relative w-[88vw] h-[70vh] max-w-5xl flex items-center justify-center">
+                {active.photos?.length === 3 ? (
+                  <div className="relative aspect-[4/3] w-full max-w-[calc(70vh*4/3)]">
+                    <ConferenceCollage item={active} />
+                  </div>
+                ) : <Image
                   src={active.image}
                   alt={active.title}
                   fill
                   className="object-contain"
                   sizes="88vw"
                   priority
-                />
+                />}
               </div>
               <div className="mt-3 max-w-3xl text-center px-4">
                 <p className="text-sm font-semibold text-white">{active.title}</p>

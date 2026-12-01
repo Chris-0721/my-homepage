@@ -212,6 +212,56 @@ body {
   padding: 1.5rem;
 }
 
+/* 会议相册：邀请函与现场原图的相纸拼贴。 */
+.conference-collage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 45% 40%, #efede8, #c7c2b9);
+}
+
+.conference-paper {
+  position: absolute;
+  background: #fcfbf8;
+  border: 1px solid #ddd8cf;
+  box-shadow: 4px 6px 8px #39342c55;
+}
+
+.conference-paper img {
+  padding: 2.5%;
+}
+
+.conference-invitation {
+  left: 3.5%;
+  top: 5%;
+  width: 46%;
+  height: 90%;
+  transform: rotate(-1.5deg);
+}
+
+.conference-photo-1,
+.conference-photo-2 {
+  top: 3%;
+  width: 40%;
+  height: 35.5%;
+  left: 52%;
+  transform: rotate(2deg);
+}
+
+.conference-photo-2 {
+  top: 32%;
+  left: 58%;
+  transform: rotate(-2deg);
+}
+
+.conference-photo-3 {
+  left: 52%;
+  top: 61%;
+  width: 40%;
+  height: 35.5%;
+  transform: rotate(1.5deg);
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
