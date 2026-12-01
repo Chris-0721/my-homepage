@@ -2,6 +2,8 @@
 
 核验日期：2026-12-01。补齐 31 篇缺失摘要，原有 3 篇摘要保持不变，合计 34 篇。
 
+后续更新（2026-12-01）：`wang2026optical`《Optical Möbius Snails》已于 2026-11-13 正式在线发表于 *Laser & Photonics Reviews*，文章号 e72185，DOI [10.1002/lpor.72185](https://doi.org/10.1002/lpor.72185)。根据 [Wiley Early View](https://onlinelibrary.wiley.com/toc/18638899/2021/0/0) 和[出版社登记的 Crossref 记录](https://api.crossref.org/works/10.1002/lpor.72185)，将预印本条目及摘要更新为正式版；尚未分配卷期，不填入推测值。
+
 摘要保留正式英文内容，仅移除 XML/HTML 标记、摘要标题和多余空白；上下标及数学符号以可读 Unicode 表示。按题名和作者 Xi Xie 核对记录，并补充原条目缺失的 DOI。
 
 一篇 IEEE Photonics Technology Letters 论文使用 OpenAlex 索引的正式出版版本摘要（IEEE 页面自动访问不可用）；其余来自出版社页面、出版社向 Crossref 登记的摘要或 PubMed 索引。RSC 论文采用完整文字摘要，而非 Crossref 中的一句图文摘要。
