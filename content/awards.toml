@@ -1,12 +1,23 @@
 type = "card"
 title = "Awards & Conference Presentations"
-description = "Patents, honors and conference presentations of Xi Xie (谢希), including CSMNT2026 in Shaoxing, the China Optical Society Academic Annual Conference 2026 and PIESR Chiba 2025."
+description = "Patents, honors and conference presentations of Xi Xie (谢希), including the 9th National Symposium on Optical Tweezers and Applications in Changsha, CSMNT2026 in Shaoxing, the China Optical Society Academic Annual Conference 2026 and PIESR Chiba 2025."
 
 [[items]]
 title = "Patent (Inventor)"
 subtitle = "China Invention Patent"
 date = "2022"
 content = "一种基于全息倏逝波光镊的智能分析方法与装置。Inventors: Zhang, Yuquan; Xie, Xi; Wang, Xianyou; Min, Changjun; Yuan, Xiaocong. Patent No. 202111310256.9."
+
+[[items]]
+title = "Invited Talk"
+subtitle = "9th National Symposium on Optical Tweezers and Applications"
+date = "2026"
+content = "Invited talk on ‘Structured Light-Field Control and Optical-Force Skyrmions’, covering the manipulation and sorting of micro- and nanoparticles. Held on 27–29 November 2026 at Zhongwei Shennong Hotel, Changsha, Hunan, China. Hosted by the Hunan Optical Society."
+images = [
+  "/Conference/optical-tweezers2026-1.jpg",
+  "/Conference/optical-tweezers2026-2.jpg",
+  "/Conference/optical-tweezers2026-3.jpg"
+]
 
 [[items]]
 title = "Invited Talk"

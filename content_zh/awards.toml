@@ -1,12 +1,23 @@
 type = "card"
 title = "奖项与会议报告"
-description = "谢希（Xi Xie）的发明专利、荣誉奖励与学术会议报告，含中国微米纳米技术学会学术年会 CSMNT2026（绍兴）、中国光学学会学术大会 2026、PIESR Chiba 2025 等。"
+description = "谢希（Xi Xie）的发明专利、荣誉奖励与学术会议报告，含第九届全国光镊技术及其应用研讨会（长沙）、中国微米纳米技术学会学术年会 CSMNT2026（绍兴）、中国光学学会学术大会 2026、PIESR Chiba 2025 等。"
 
 [[items]]
 title = "专利（发明人）"
 subtitle = "中国发明专利"
 date = "2022"
 content = "一种基于全息倏逝波光镊的智能分析方法与装置。发明人：张聿全; 谢希; 汪先友; 闵长俊; 袁小聪。专利号：202111310256.9。"
+
+[[items]]
+title = "邀请报告"
+subtitle = "第九届全国光镊技术及其应用研讨会"
+date = "2026"
+content = "2026 年 11 月 27–29 日参加会议，受邀作题为「结构光场调控与光力斯格明子」的报告，介绍微纳颗粒的操控与分选。中国·湖南·长沙，中维神农大酒店。会议主办：湖南省光学学会。"
+images = [
+  "/Conference/optical-tweezers2026-1.jpg",
+  "/Conference/optical-tweezers2026-2.jpg",
+  "/Conference/optical-tweezers2026-3.jpg"
+]
 
 [[items]]
 title = "邀请报告"
