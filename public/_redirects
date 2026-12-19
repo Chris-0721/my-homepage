@@ -1,4 +1,13 @@
 # Cloudflare Pages redirects.
+# Temporary while the university announcement is pending.
+/cdut-forum-2026/ /awards/ 302
+/cdut-forum-2026 /awards/ 302
+/cdut-forum-2026/index.html /awards/ 302
+/cdut-forum-2026/index.txt /awards/ 302
+/Conference/cdut-forum-2026-morning.webp /awards/ 302
+/Conference/cdut-forum-2026-afternoon.webp /awards/ 302
+/Conference/cdut-forum-2026-chairs.webp /awards/ 302
+/Conference/cdut-forum-2026-discussion.webp /awards/ 302
 #
 # NOTE: the previous `/* /index.html 200` rule made every unknown URL return the
 # homepage with HTTP 200 (a "soft 404"), which wastes crawl budget and can cause
