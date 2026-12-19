@@ -8,6 +8,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { parse } from 'smol-toml';
 
 const SITE_URL = 'https://xxlab.org';
 const root = process.cwd();
@@ -46,6 +47,12 @@ function latestMtime(dirs) {
 
 function collectRoutes() {
   const routes = new Set(['/']);
+  const newsPath = path.join(root, 'content', 'news.toml');
+  if (fs.existsSync(newsPath)) {
+    for (const item of parse(fs.readFileSync(newsPath, 'utf-8')).news ?? []) {
+      if (item.article) routes.add(`/${item.article}/`);
+    }
+  }
 
   for (const localeDir of ['content', 'content_zh']) {
     const configPath = path.join(root, localeDir, 'config.toml');

@@ -8,6 +8,8 @@ import { useMessages } from '@/lib/i18n/useMessages';
 export interface NewsItem {
     date: string;
     content: string;
+    article?: string;
+    label?: string;
 }
 
 interface NewsProps {
@@ -36,7 +38,14 @@ export default function News({ items, title, initialCount = 6 }: NewsProps) {
                 {visibleItems.map((item, index) => (
                     <div key={index} className="flex items-start space-x-3">
                         <span className="text-xs text-neutral-500 mt-1 w-16 flex-shrink-0">{item.date}</span>
-                        <p className="text-sm text-neutral-700 dark:text-neutral-300">{item.content}</p>
+                        <p className="text-sm text-neutral-700 dark:text-neutral-300">
+                            {item.content}
+                            {item.article && (
+                                <a href={`/${item.article}/`} className="ml-2 inline-block font-medium text-primary underline decoration-accent underline-offset-4 hover:text-accent">
+                                    {item.label} →
+                                </a>
+                            )}
+                        </p>
                     </div>
                 ))}
             </div>

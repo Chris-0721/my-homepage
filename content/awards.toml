@@ -9,6 +9,17 @@ date = "2022"
 content = "一种基于全息倏逝波光镊的智能分析方法与装置。Inventors: Zhang, Yuquan; Xie, Xi; Wang, Xianyou; Min, Changjun; Yuan, Xiaocong. Patent No. 202111310256.9."
 
 [[items]]
+title = "Organizing Committee Member and Speaker"
+subtitle = "Youth Forum on Electromagnetic Wave–Matter Interactions and Control"
+date = "2026"
+content = "Chengdu University of Technology, 11–13 December 2026. In the structured light session on 12 December, I presented “Control of Topological Light Fields and Their Use in Optical Tweezers.” I discussed how optical symmetry affects particle trapping and rotation, and presented simulations of chiral sorting with optical force skyrmions. [Forum report and photos](/cdut-forum-2026/)"
+images = [
+  "/Conference/cdut-forum-2026-xie.webp",
+  "/Conference/cdut-forum-2026-opening.webp",
+  "/Conference/cdut-forum-2026-group.webp",
+]
+
+[[items]]
 title = "Invited Talk"
 subtitle = "9th National Symposium on Optical Tweezers and Applications"
 date = "2026"

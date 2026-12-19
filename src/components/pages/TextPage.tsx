@@ -31,6 +31,14 @@ export default function TextPage({ config, content, embedded = false }: TextPage
                         h2: ({ children }) => <h2 className="text-2xl font-serif font-bold text-primary mt-8 mb-4 border-b border-neutral-200 dark:border-neutral-800 pb-2">{children}</h2>,
                         h3: ({ children }) => <h3 className="text-xl font-semibold text-primary mt-6 mb-3">{children}</h3>,
                         p: ({ children }) => <p className="mb-4 last:mb-0">{children}</p>,
+                        img: ({ src, alt }) => typeof src === 'string' && (
+                            <a href={src} target="_blank" rel="noopener noreferrer" className="block my-6 text-center">
+                                {/* Markdown photos have variable aspect ratios and are already optimized. */}
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img src={src} alt={alt} loading="lazy" className="mx-auto w-full rounded-lg" />
+                                <span className="mt-2 block text-sm text-neutral-600">{alt}</span>
+                            </a>
+                        ),
                         ul: ({ children }) => <ul className="list-disc list-inside mb-4 space-y-1 ml-4">{children}</ul>,
                         ol: ({ children }) => <ol className="list-decimal list-inside mb-4 space-y-1 ml-4">{children}</ol>,
                         li: ({ children }) => <li className="mb-1">{children}</li>,

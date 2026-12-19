@@ -3,6 +3,7 @@ import { getMarkdownContent, getBibtexContent, getTomlContent, getPageConfig } f
 import { parseBibTeX } from '@/lib/bibtexParser';
 import HomePageClient, { type HomePageLocaleData } from '@/components/home/HomePageClient';
 import type { ResearchNewsItem } from '@/components/home/ResearchNews';
+import type { NewsItem } from '@/components/home/News';
 import { Publication } from '@/types/publication';
 import { BasePageConfig, PublicationPageConfig, TextPageConfig, CardPageConfig } from '@/types/page';
 import { getRuntimeI18nConfig } from '@/lib/i18n/config';
@@ -20,11 +21,6 @@ interface SectionConfig {
   galleryItems?: ResearchNewsItem[];
   /** gallery 板块的图框版式，缺省 landscape（4:3） */
   shape?: 'landscape' | 'portrait';
-}
-
-interface NewsItem {
-  date: string;
-  content: string;
 }
 
 type PageData =

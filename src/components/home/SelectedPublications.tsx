@@ -64,6 +64,12 @@ export default function SelectedPublications({ publications, title, enableOnePag
                                 {pub.description}
                             </p>
                         )}
+                        {pub.press?.map((item) => (
+                            <a key={item.url} href={item.url} target="_blank" rel="noopener noreferrer"
+                               className="mr-3 inline-block text-xs font-medium text-primary underline decoration-accent underline-offset-4 hover:text-accent">
+                                {item.label || messages.publications.press} ↗
+                            </a>
+                        ))}
                     </motion.div>
                 ))}
             </div>
