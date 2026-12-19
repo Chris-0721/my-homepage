@@ -268,7 +268,8 @@ export default function PublicationsList({ config, publications, embedded = fals
                                                 src={`/papers/${pub.preview}`}
                                                 alt={pub.title}
                                                 fill
-                                                className={pub.previewShape === 'portrait' ? 'object-contain' : 'object-cover'}
+                                                className={pub.previewShape === 'original' ? 'object-contain bg-white' :
+                                                    pub.previewShape === 'portrait' ? 'object-contain' : 'object-cover'}
                                                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                                             />
                                         </div>

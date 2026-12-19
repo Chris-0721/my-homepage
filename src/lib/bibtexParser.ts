@@ -61,12 +61,8 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
 
     // Parse preview field (remove braces if present)
     const preview = tags.preview?.replace(/[{}]/g, '');
-    // 预览图版式：previewShape={portrait} → 3:4 竖框；缺省 landscape（4:3 横框）
-    const shapeRaw = tags.previewShape || tags.previewshape || '';
-    const previewShape =
-      shapeRaw.replace(/[{}]/g, '').toLowerCase() === 'portrait'
-        ? ('portrait' as const)
-        : undefined;
+    const shape = (tags.previewShape || tags.previewshape || '').replace(/[{}]/g, '').toLowerCase();
+    const previewShape = shape === 'portrait' || shape === 'original' ? shape : undefined;
 
     // 媒体报道：press={名称|URL}，多条用 ;; 分隔；名称可省略（渲染为通用「公众号报道」）
     const press: PublicationPress[] = (tags.press || '')
